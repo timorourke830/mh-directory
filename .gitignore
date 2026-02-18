@@ -1,0 +1,15 @@
+node_modules/
+.env
+.env.local
+.next/
+__pycache__/
+*.pyc
+.venv/
+dist/
+*.log
+.DS_Store
+
+# Large data files - don't commit to git
+*.xlsx
+combined-raw.csv
+.claude/
